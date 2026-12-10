@@ -954,3 +954,313 @@
   /* hauteur constante : pas de saut de page quand on change d'écran */
   .wf-stage { min-height: calc(66.2cqw + 2.6rem); }
 }
+
+/* ==========================================================================
+   Wireframes de la page IA générative : « Assistant conversationnel », « Chat avec un document » et « Points clés d'un document »
+
+   ----- Assistant conversationnel (écran de référence 1920 px de large, capture défilante) -----
+   Sans en-tête de plateforme (écran de classe « wf-dz wf-as ») ; classes en .wf-as-*.
+   Le corps de page est en flux normal (flex) : seule la hauteur de l'écran est fixée
+   (style="height:…" + data-wf-h sur .wf-viewport).
+   ========================================================================== */
+.wf-as { background-color: #fff; color: #2b2f36; }
+.wf-as > * { box-sizing: border-box; }
+.wf-as svg.wf-i { width: 20px; height: 20px; }
+
+.wf-as-body { display: flex; align-items: flex-start; }
+
+/* ----- Panneau des conversations (hauteur de la zone visible, liste coupée en bas) ----- */
+.wf-as-side {
+  position: relative;
+  flex: none;
+  width: 582px;
+  height: 827px;
+  padding: 19px 0 0 19px;
+  overflow: hidden;
+  border-right: 1px solid #e3e5e8;
+  box-sizing: border-box;
+}
+
+.wf-as-collapse {
+  position: absolute;
+  top: 19px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 54px;
+  border-radius: 6px 0 0 6px;
+  background-color: #f1f2f4;
+  color: #374151;
+}
+
+.wf-as-collapse svg.wf-i { width: 16px; height: 16px; }
+
+.wf-as-new {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 12px;
+  border-radius: 3px;
+  background-color: #4b5563;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.wf-as-find {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 510px;
+  height: 48px;
+  margin-top: 30px;
+  padding: 0 4px 0 14px;
+  border: 1px solid #e3e5e8;
+  border-radius: 3px;
+  color: #4b5563;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.wf-as-find-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 3px;
+  background-color: #4b5563;
+  color: #fff;
+}
+
+/* fausse barre de défilement (non interactive) : l'historique défile */
+.wf-as-track { position: absolute; top: 150px; right: 10px; bottom: 10px; width: 9px; border-radius: 5px; background-color: #f1f2f4; pointer-events: none; }
+.wf-as-thumb { position: absolute; top: 1px; left: 1px; width: 7px; height: 250px; border-radius: 4px; background-color: #c8ccd2; }
+
+.wf-as-group { margin-top: 38px; padding-left: 9px; color: #4b5563; font-size: 14px; font-weight: 700; line-height: 20px; }
+
+.wf-as-conv { position: relative; width: 510px; padding: 12px 52px 12px 9px; box-sizing: border-box; }
+.wf-as-conv.is-active { margin-top: 8px; background-color: #f3f4f6; }
+.wf-as-conv-dom { color: #111827; font-size: 16px; font-weight: 500; line-height: 24px; }
+.wf-as-conv-q { color: #374151; font-size: 16px; line-height: 24px; }
+.wf-as-conv-date { margin-top: 2px; color: #4b5563; font-size: 12px; line-height: 18px; }
+.wf-as-conv-dots { position: absolute; top: 12px; right: 14px; color: #4b5563; }
+.wf-as-conv + .wf-as-conv { margin-top: 14px; }
+.wf-as-conv.is-active + .wf-as-group { margin-top: 28px; }
+
+/* menu d'actions d'une conversation (ouvert depuis « ... »), posé au-dessus du panneau */
+.wf-as-menu {
+  position: absolute;
+  top: 241px;
+  left: 487px;
+  z-index: 3;
+  width: 160px;
+  padding: 8px;
+  border: 1px solid #e3e5e8;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+}
+
+.wf-as-menu-item { display: flex; align-items: center; gap: 10px; height: 43px; padding: 0 10px; color: #111827; font-size: 16px; }
+.wf-as-menu-item svg.wf-i { color: #374151; }
+.wf-as-menu-item.is-hover { height: 36px; margin: 3.5px 0; border-radius: 6px; background-color: #f1f2f4; }
+
+/* ----- Zone de conversation ----- */
+.wf-as-main { position: relative; flex: 1; padding: 19px 90px 0 102px; box-sizing: border-box; }
+
+.wf-as-q {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 52px;
+  margin: 0 -30px 0 auto;
+  padding: 0 28px;
+  border-radius: 26px 6px 26px 26px;
+  background-color: #4b5563;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.wf-as-chat { position: relative; margin-top: 30px; }
+
+.wf-as-badge {
+  position: absolute;
+  top: 0;
+  left: -49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.wf-as-card {
+  padding: 21px 21px 28px;
+  border: 1px solid #e3e5e8;
+  border-radius: 6px 28px 28px 28px;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.wf-as-tabs { display: flex; gap: 16px; margin-bottom: 20px; }
+
+.wf-as-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 32px;
+  border-radius: 2px;
+  background-color: #f1f2f4;
+  color: #4b5563;
+  font-size: 16px;
+}
+
+.wf-as-tab.is-active { background-color: #e5e7eb; color: #111827; font-weight: 500; }
+
+.wf-as-h { margin-top: 14px; color: #111827; font-size: 16px; font-weight: 700; line-height: 24px; }
+.wf-as-tabs + .wf-as-h { margin-top: 0; }
+.wf-as-p { margin-top: 6px; }
+.wf-as-p + .wf-as-p { margin-top: 10px; }
+
+/* texte de la réponse : barres grises (aucun contenu réel) ; la dernière ligne porte les renvois */
+.wf-as-line { display: flex; align-items: center; gap: 6px; height: 23px; }
+.wf-as-line i { display: block; flex: none; width: 100%; height: 9px; border-radius: 3px; background-color: #e3e6ea; }
+.wf-as-line i + .wf-as-ref { margin-left: 4px; }
+
+.wf-as-ref {
+  flex: none;
+  padding: 0 5px;
+  border: 1px solid #6b7280;
+  border-radius: 3px;
+  color: #374151;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.wf-as-actions { display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin-top: 26px; color: #4b5563; }
+.wf-as-lang { height: 32px; padding: 0 16px; border: 1px solid #d1d5db; border-radius: 3px; color: #374151; font-size: 14px; line-height: 30px; box-sizing: border-box; }
+.wf-as-vsep { width: 1px; height: 22px; background-color: #d1d5db; }
+.wf-as-rule { height: 1px; margin-top: 20px; background-color: #9ca3af; }
+
+.wf-as-refs-head { display: flex; align-items: center; gap: 12px; margin-top: 21px; color: #111827; font-size: 16px; font-weight: 500; line-height: 24px; }
+.wf-as-refs-head svg.wf-i { width: 16px; height: 16px; }
+.wf-as-refs-intro { margin-top: 14px; color: #4b5563; font-size: 15px; line-height: 22px; }
+
+.wf-as-doc { height: 97px; margin-top: 17px; padding: 21px 17px 0; background-color: #f1f2f4; box-sizing: border-box; }
+.wf-as-refs-intro + .wf-as-doc { margin-top: 22px; }
+.wf-as-doc-title { color: #111827; font-size: 17px; line-height: 24px; }
+.wf-as-doc-title b { margin-right: 8px; font-weight: 700; }
+.wf-as-doc-meta { margin-top: 9px; color: #374151; font-size: 14px; line-height: 20px; }
+
+.wf-as-more { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 24px; color: #111827; font-size: 16px; font-weight: 700; line-height: 24px; }
+.wf-as-more svg.wf-i { width: 16px; height: 16px; }
+
+/* ==========================================================================
+   Chat avec un document (écran de référence 1920 × 827 px)
+   Écran de classe « wf-dz wf-as wf-cd » : sans en-tête de plateforme, panneaux positionnés en absolu.
+   Réutilise .wf-sr-help (bouton « Assistance ») et .wf-sr-pagebar (barre de la page).
+   ========================================================================== */
+.wf-cd-doc {
+  position: absolute;
+  top: 19px;
+  left: 0;
+  width: 741px;
+  height: 772px;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.14);
+}
+
+.wf-cd-doc > * { position: absolute; }
+.wf-cd-crumb { top: 20px; left: 51px; font-size: 14px; line-height: 20px; color: #2b2f36; }
+.wf-cd-book { top: 72px; left: 108px; color: #374151; font-size: 32px; font-weight: 500; line-height: 40px; letter-spacing: -0.01em; }
+.wf-cd-art { left: 150px; color: #1f2937; font-size: 28px; line-height: 36px; }
+.wf-cd-upd { top: 215px; left: 150px; font-size: 16px; line-height: 24px; color: #2b2f36; }
+.wf-cd-sec { top: 263px; left: 150px; color: #111827; font-size: 22px; font-weight: 500; line-height: 30px; }
+.wf-cd-text { top: 311px; left: 150px; width: 398px; }
+.wf-cd-line { display: flex; align-items: center; height: 27px; }
+.wf-cd-line i { display: block; width: 100%; height: 10px; border-radius: 3px; background-color: #e3e6ea; }
+.wf-cd-track { top: 73px; left: 716px; width: 6px; height: 648px; border-radius: 3px; background-color: #f1f2f4; }
+.wf-cd-thumb { position: absolute; top: 0; left: 0; width: 6px; height: 104px; border-radius: 3px; background-color: #c8ccd2; }
+
+.wf-cd-panel {
+  position: absolute;
+  top: 19px;
+  left: 779px;
+  width: 1121px;
+  height: 772px;
+  border-left: 3px solid #9ca3af;
+  border-radius: 6px 0 0 6px;
+  background-color: #fff;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.14);
+  box-sizing: border-box;
+}
+
+.wf-cd-panel > * { position: absolute; }
+.wf-cd-ptitle { top: 22px; left: 46px; color: #374151; font-size: 22px; font-weight: 500; line-height: 30px; }
+
+.wf-cd-tab { top: 18px; display: flex; align-items: center; justify-content: center; width: 144px; height: 38px; border-radius: 3px; color: #4b5563; font-size: 16px; font-weight: 500; }
+.wf-cd-tab.is-active { background-color: #4b5563; color: #fff; font-weight: 700; }
+
+.wf-cd-collapse { top: 99px; left: 1px; display: flex; align-items: center; justify-content: center; width: 24px; height: 58px; border-radius: 0 6px 6px 0; background-color: #f1f2f4; color: #374151; }
+.wf-cd-collapse svg.wf-i { width: 16px; height: 16px; }
+
+.wf-cd-inner { top: 87px; left: 46px; width: 1021px; height: 569px; background-color: #f4f5f6; }
+.wf-cd-inner > * { position: absolute; }
+.wf-cd-hello { top: 18px; right: 0; left: 0; color: #111827; font-size: 18px; font-weight: 700; line-height: 26px; text-align: center; }
+.wf-cd-q { left: 18px; width: 966px; padding: 19px 30px 0; border-radius: 6px; background-color: #fff; box-shadow: 0 1px 0 #e5e7eb; color: #374151; font-size: 18px; line-height: 27px; box-sizing: border-box; }
+.wf-cd-q.is-short { padding-top: 20px; }
+.wf-cd-tri { left: 1007px; width: 0; height: 0; border-right: 5px solid transparent; border-left: 5px solid transparent; }
+.wf-cd-tri.is-up { top: 7px; border-bottom: 8px solid #9ca3af; }
+.wf-cd-tri.is-down { top: 323px; border-top: 8px solid #9ca3af; }
+
+.wf-cd-input { top: 534px; left: 135px; width: 775px; height: 70px; border: 2px solid #9ca3af; border-radius: 6px; background-color: #fff; box-sizing: border-box; }
+.wf-cd-input > span:first-child { position: absolute; top: 22px; left: 22px; color: #9ca3af; font-size: 16px; line-height: 24px; }
+.wf-cd-send { position: absolute; top: 6px; right: 22px; display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 6px; background-color: #e5e7eb; color: #9ca3af; }
+.wf-cd-send svg.wf-i { width: 26px; height: 26px; }
+.wf-cd-trash { top: 556px; left: 945px; color: #9ca3af; }
+.wf-cd-trash svg.wf-i { width: 26px; height: 26px; }
+.wf-cd-note { top: 722px; left: 195px; width: 724px; color: #374151; font-size: 11px; font-style: italic; line-height: 17px; text-align: center; }
+
+/* ==========================================================================
+   Points clés d'un document (écran de référence 1920 × 827 px)
+   Même écran que « Chat avec un document » (.wf-cd : document à gauche, panneau « Fonctionnalités IA »
+   à droite, onglet « Points clés » actif) ; seule la liste de cartes est propre à cet écran.
+   ========================================================================== */
+.wf-pk-list { top: 99px; left: 61px; width: 979px; height: 562px; overflow: hidden; }
+
+.wf-pk-card {
+  position: absolute;
+  left: 0;
+  width: 979px;
+  height: 195px;
+  border: 1px solid #e3e5e8;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.wf-pk-card.is-active { border-left: 3px solid #9ca3af; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.14); }
+.wf-pk-title { position: absolute; top: 18px; left: 20px; color: #111827; font-size: 20px; font-weight: 700; line-height: 28px; }
+.wf-pk-info { position: absolute; top: 19px; right: 22px; color: #374151; }
+.wf-pk-info svg.wf-i { width: 24px; height: 24px; }
+.wf-pk-desc { position: absolute; top: 57px; right: 34px; left: 24px; }
+.wf-pk-badge { position: absolute; top: 149px; left: 19px; display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 1.5px solid #6b7280; border-radius: 8px; color: #4b5563; font-size: 14px; box-sizing: border-box; }
+
+.wf-pk-track { top: 105px; left: 1058px; width: 10px; height: 533px; border-radius: 5px; background-color: #f6f7f8; }
+.wf-pk-thumb { position: absolute; top: 5px; left: 1px; width: 8px; height: 258px; border-radius: 4px; background-color: #c8ccd2; }
+.wf-pk-tri { left: 1058px; width: 0; height: 0; border-right: 5px solid transparent; border-left: 5px solid transparent; }
+.wf-pk-tri.is-up { top: 92px; border-bottom: 8px solid #9ca3af; }
+.wf-pk-tri.is-down { top: 643px; border-top: 8px solid #9ca3af; }

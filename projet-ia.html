@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/cas-client.css" />
+  <link rel="stylesheet" href="css/wireframes.css" />
   <link rel="stylesheet" href="css/cas-toc.css" />
 </head>
 <body>
@@ -201,16 +202,145 @@
         </ul>
       </section>
 
-      <!-- Wireframe -->
+      <!-- Wireframes (slider : assistant conversationnel, chat avec un document, points clés d'un document) -->
       <section>
-        <h2>Wireframe</h2>
+        <h2>Wireframes</h2>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="wf-i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="wf-i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16v4M17 18h4"/></symbol><symbol id="wf-i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol><symbol id="wf-i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.4 9.8l6-.8z"/></symbol><symbol id="wf-i-folder" viewBox="0 0 24 24"><path d="M3 6.5h6l2 2.5h10v10H3z"/></symbol><symbol id="wf-i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="wf-i-chevup" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol><symbol id="wf-i-chevleft" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="wf-i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v5M9.5 10.5h5"/></symbol><symbol id="wf-i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V4H4v12h4"/></symbol><symbol id="wf-i-thumbup" viewBox="0 0 24 24"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2 3l-.7 3H19a1.5 1.5 0 0 1 1.5 1.8l-1.4 6A2 2 0 0 1 17.2 20H7"/></symbol><symbol id="wf-i-thumbdown" viewBox="0 0 24 24"><g transform="rotate(180 12 12)"><path d="M7 11v9H4v-9z"/><path d="M7 11l4-7c1.5 0 2.5 1 2 3l-.7 3H19a1.5 1.5 0 0 1 1.5 1.8l-1.4 6A2 2 0 0 1 17.2 20H7"/></g></symbol><symbol id="wf-i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol><symbol id="wf-i-chevright" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="wf-i-send" viewBox="0 0 24 24"><path d="M3 4l18 8-18 8 3.5-8z"/><path d="M6.5 12H14"/></symbol><symbol id="wf-i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></symbol><symbol id="wf-i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7"/><path d="M12 17h.01"/></symbol><symbol id="wf-i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></symbol><symbol id="wf-i-edit" viewBox="0 0 24 24"><path d="M11 5H5v14h14v-6"/><path d="M18 3l3 3-9 9H9v-3z"/></symbol><symbol id="wf-i-archive" viewBox="0 0 24 24"><path d="M3 5h18v4H3z"/><path d="M5 9v10h14V9"/><path d="M10 13h4"/></symbol><symbol id="wf-i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol></defs></svg>
+        <div class="wf-slider" data-wf-slider>
+        <div class="wf-slide" data-title="Assistant conversationnel" style="--r:2.3216">
         <div class="wireframe-placeholder">
           <div class="wireframe-bar">
             <span class="wireframe-dot wireframe-dot-red"></span>
             <span class="wireframe-dot wireframe-dot-yellow"></span>
             <span class="wireframe-dot wireframe-dot-green"></span>
           </div>
-          <div class="wireframe-body">Wireframe à venir</div>
+          <div class="wf-viewport is-scroll" style="aspect-ratio: 1920 / 827" data-wf-w="1920" data-wf-h="1162" data-wf-view-h="827" role="img" aria-label="Wireframe anonymisé de l'assistant conversationnel : historique des conversations, question posée, réponse structurée avec renvois vers les sources et références consultables (capture défilante)" tabindex="0">
+            <div class="wf-sizer">
+              <div class="wf-screen wf-dz wf-as" style="width:1920px;height:1162px" aria-hidden="true">
+  <div class="wf-as-body" style="height:1162px">
+    <div class="wf-as-side">
+      <span class="wf-as-collapse"><svg class="wf-i"><use href="#wf-i-chevleft"/></svg></span>
+      <span class="wf-as-new"><svg class="wf-i"><use href="#wf-i-chat"/></svg>Nouvelle conversation</span>
+      <div class="wf-as-find"><span>Rechercher dans les conversations</span><span class="wf-as-find-btn"><svg class="wf-i"><use href="#wf-i-search"/></svg></span></div>
+      <div class="wf-as-group">Aujourd'hui</div>
+      <div class="wf-as-conv is-active"><div class="wf-as-conv-dom">Tous domaines</div><div class="wf-as-conv-q">Question posée à l'assistant</div><span class="wf-as-conv-dots"><svg class="wf-i"><use href="#wf-i-dots"/></svg></span></div>
+      <div class="wf-as-group">Les 7 derniers jours</div>
+      <div class="wf-as-conv"><div class="wf-as-conv-dom">Fiscal et patrimoine</div><div class="wf-as-conv-q">Intitulé de la question posée à l'assistant, sur deux lignes maximum…</div><div class="wf-as-conv-date">JJ mois AAAA</div></div><div class="wf-as-conv"><div class="wf-as-conv-dom">Tous domaines</div><div class="wf-as-conv-q">Intitulé de la question posée à l'assistant, sur deux lignes maximum…</div><div class="wf-as-conv-date">JJ mois AAAA</div></div><div class="wf-as-conv"><div class="wf-as-conv-dom">Tous domaines</div><div class="wf-as-conv-q">Intitulé de la question posée à l'assistant, sur deux lignes maximum…</div><div class="wf-as-conv-date">JJ mois AAAA</div></div><div class="wf-as-conv"><div class="wf-as-conv-dom">Tous domaines</div><div class="wf-as-conv-q">Intitulé de la question posée à l'assistant, sur deux lignes maximum…</div><div class="wf-as-conv-date">JJ mois AAAA</div></div>
+      <span class="wf-as-track"><span class="wf-as-thumb"></span></span>
+    </div>
+    <div class="wf-as-main">
+      <div class="wf-as-q">Question posée à l'assistant</div>
+      <div class="wf-as-chat">
+        <span class="wf-as-badge">IA</span>
+        <div class="wf-as-card">
+          <div class="wf-as-tabs"><span class="wf-as-tab is-active">Expert</span><span class="wf-as-tab">Opérationnel</span></div>
+          <div class="wf-as-h">Titre section 1</div>
+          <div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:58%"></i><span class="wf-as-ref">Réf.</span></div></div><div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:40%"></i><span class="wf-as-ref">Réf.</span><span class="wf-as-ref">Réf.</span></div></div>
+          <div class="wf-as-h">Titre section 2</div>
+          <div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:66%"></i><span class="wf-as-ref">Réf.</span></div></div><div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:34%"></i><span class="wf-as-ref">Réf.</span><span class="wf-as-ref">Réf.</span></div></div>
+          <div class="wf-as-h">Titre section 3</div>
+          <div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:52%"></i><span class="wf-as-ref">Réf.</span></div></div><div class="wf-as-p"><div class="wf-as-line"><i></i></div><div class="wf-as-line"><i style="width:72%"></i><span class="wf-as-ref">Réf.</span></div></div>
+          <div class="wf-as-actions"><span class="wf-as-lang">Anglais</span><span class="wf-as-vsep"></span><svg class="wf-i"><use href="#wf-i-copy"/></svg><svg class="wf-i"><use href="#wf-i-thumbup"/></svg><svg class="wf-i"><use href="#wf-i-thumbdown"/></svg></div>
+          <div class="wf-as-rule"></div>
+          <div class="wf-as-refs-head">Voir les références<svg class="wf-i"><use href="#wf-i-chevup"/></svg></div>
+          <div class="wf-as-refs-intro">La réponse se base sur les informations contenues dans les documents suivants :</div>
+          <div class="wf-as-doc"><div class="wf-as-doc-title"><b>1 -</b>Titre du document</div><div class="wf-as-doc-meta">Titre ouvrage - MM/AAAA</div></div>
+          <div class="wf-as-doc"><div class="wf-as-doc-title"><b>2 -</b>Titre du document</div><div class="wf-as-doc-meta">Titre ouvrage - MM/AAAA</div></div>
+          <div class="wf-as-more">Afficher plus de documents<svg class="wf-i"><use href="#wf-i-chevron"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wf-as-menu">
+    <div class="wf-as-menu-item"><svg class="wf-i"><use href="#wf-i-download"/></svg>Télécharger</div>
+    <div class="wf-as-menu-item"><svg class="wf-i"><use href="#wf-i-edit"/></svg>Renommer</div>
+    <div class="wf-as-menu-item"><svg class="wf-i"><use href="#wf-i-archive"/></svg>Archiver</div>
+    <div class="wf-as-menu-item is-hover"><svg class="wf-i"><use href="#wf-i-trash"/></svg>Supprimer</div>
+  </div>
+</div>
+            </div>
+          </div>
+        </div>
+        <p class="wf-caption">Assistant conversationnel : historique des conversations et menu d'actions (télécharger, renommer, archiver, supprimer), réponse structurée avec renvois vers les sources, et références consultables. La capture défile dans le cadre.</p>
+        </div>
+        <div class="wf-slide" data-title="Chat avec un document" style="--r:2.3216">
+        <div class="wireframe-placeholder">
+          <div class="wireframe-bar">
+            <span class="wireframe-dot wireframe-dot-red"></span>
+            <span class="wireframe-dot wireframe-dot-yellow"></span>
+            <span class="wireframe-dot wireframe-dot-green"></span>
+          </div>
+          <div class="wf-viewport" style="aspect-ratio: 1920 / 827" data-wf-w="1920" data-wf-h="827" role="img" aria-label="Wireframe anonymisé du chat avec un document : lecture du document à gauche, panneau Fonctionnalités IA à droite avec onglets Chat, Points clés, Traduction et Résumé, questions suggérées et zone de saisie">
+            <div class="wf-screen wf-dz wf-as wf-cd" style="width:1920px;height:827px" aria-hidden="true">
+  <div class="wf-cd-doc">
+    <div class="wf-cd-crumb">Accueil &gt; Titre du document</div>
+    <div class="wf-cd-book">Titre ouvrage</div>
+    <div class="wf-cd-art" style="top:156px">Titre du document</div>
+    <div class="wf-cd-upd">Mis à jour MM/AAAA</div>
+    <div class="wf-cd-sec">a) Titre de section</div>
+    <div class="wf-cd-text"><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:94%"></i></div><div class="wf-cd-line"><i style="width:97%"></i></div><div class="wf-cd-line"><i style="width:91%"></i></div><div class="wf-cd-line"><i style="width:99%"></i></div><div class="wf-cd-line"><i style="width:93%"></i></div><div class="wf-cd-line"><i style="width:96%"></i></div><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:90%"></i></div><div class="wf-cd-line"><i style="width:98%"></i></div><div class="wf-cd-line"><i style="width:95%"></i></div><div class="wf-cd-line"><i style="width:92%"></i></div><div class="wf-cd-line"><i style="width:97%"></i></div><div class="wf-cd-line"><i style="width:94%"></i></div><div class="wf-cd-line"><i style="width:78%"></i></div></div>
+    <div class="wf-cd-track"><span class="wf-cd-thumb"></span></div>
+  </div>
+  <div class="wf-cd-panel">
+    <div class="wf-cd-ptitle">Fonctionnalités IA</div>
+    <span class="wf-cd-tab is-active" style="left:497px">Chat</span>
+    <span class="wf-cd-tab" style="left:649px">Points clés</span>
+    <span class="wf-cd-tab" style="left:802px">Traduction</span>
+    <span class="wf-cd-tab" style="left:955px">Résumé</span>
+    <span class="wf-cd-collapse"><svg class="wf-i"><use href="#wf-i-chevright"/></svg></span>
+    <div class="wf-cd-inner">
+      <div class="wf-cd-hello">Quelques questions pour vous aider à démarrer :</div>
+      <div class="wf-cd-q" style="top:68px;height:94px">Question suggérée sur un point du document, sur deux lignes maximum, avec un texte assez long pour illustrer le retour à la ligne dans la zone de suggestions ?</div>
+      <div class="wf-cd-q is-short" style="top:167px;height:67px">Question suggérée sur un autre point du document ?</div>
+      <div class="wf-cd-q" style="top:239px;height:94px">Question suggérée sur un point du document, sur deux lignes maximum, avec un texte assez long pour illustrer le retour à la ligne dans la zone de suggestions ?</div>
+      <span class="wf-cd-tri is-up"></span><span class="wf-cd-tri is-down"></span>
+    </div>
+    <div class="wf-cd-input"><span>Écrivez votre question...</span><span class="wf-cd-send"><svg class="wf-i"><use href="#wf-i-send"/></svg></span></div>
+    <span class="wf-cd-trash"><svg class="wf-i"><use href="#wf-i-trash"/></svg></span>
+    <div class="wf-cd-note">Les réponses apportées par nos outils IA sont basées exclusivement sur les contenus de la plateforme, mis à jour par nos auteurs et notre équipe éditoriale. Elles accompagnent votre propre réflexion juridique et doivent être vérifiées par vos soins - Pour plus de détails, voir les CGV et CGU.</div>
+  </div>
+  <div class="wf-sr-help" style="top:730px;left:1709px"><svg class="wf-i"><use href="#wf-i-help"/></svg>Assistance</div>
+  <div class="wf-sr-pagebar"><span></span></div>
+</div>
+          </div>
+        </div>
+        <p class="wf-caption">Chat avec un document : lecture du document à gauche ; à droite, onglets Chat, Points clés, Traduction et Résumé, questions suggérées et zone de saisie.</p>
+        </div>
+        <div class="wf-slide" data-title="Points clés d'un document" style="--r:2.3216">
+        <div class="wireframe-placeholder">
+          <div class="wireframe-bar">
+            <span class="wireframe-dot wireframe-dot-red"></span>
+            <span class="wireframe-dot wireframe-dot-yellow"></span>
+            <span class="wireframe-dot wireframe-dot-green"></span>
+          </div>
+          <div class="wf-viewport" style="aspect-ratio: 1920 / 827" data-wf-w="1920" data-wf-h="827" role="img" aria-label="Wireframe anonymisé des points clés d'un document : lecture du document à gauche, panneau Fonctionnalités IA à droite avec onglet Points clés actif et liste de cartes de points clés">
+            <div class="wf-screen wf-dz wf-as wf-cd" style="width:1920px;height:827px" aria-hidden="true">
+  <div class="wf-cd-doc">
+    <div class="wf-cd-crumb">Accueil &gt; Titre du document</div>
+    <div class="wf-cd-book">Titre ouvrage</div>
+    <div class="wf-cd-art" style="top:156px">Titre du document</div>
+    <div class="wf-cd-upd">Mis à jour MM/AAAA</div>
+    <div class="wf-cd-sec">a) Titre de section</div>
+    <div class="wf-cd-text"><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:94%"></i></div><div class="wf-cd-line"><i style="width:97%"></i></div><div class="wf-cd-line"><i style="width:91%"></i></div><div class="wf-cd-line"><i style="width:99%"></i></div><div class="wf-cd-line"><i style="width:93%"></i></div><div class="wf-cd-line"><i style="width:96%"></i></div><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:90%"></i></div><div class="wf-cd-line"><i style="width:98%"></i></div><div class="wf-cd-line"><i style="width:95%"></i></div><div class="wf-cd-line"><i style="width:92%"></i></div><div class="wf-cd-line"><i style="width:97%"></i></div><div class="wf-cd-line"><i style="width:94%"></i></div><div class="wf-cd-line"><i style="width:78%"></i></div></div>
+    <div class="wf-cd-track"><span class="wf-cd-thumb"></span></div>
+  </div>
+  <div class="wf-cd-panel">
+    <div class="wf-cd-ptitle">Fonctionnalités IA</div>
+    <span class="wf-cd-tab" style="left:497px">Chat</span>
+    <span class="wf-cd-tab is-active" style="left:649px">Points clés</span>
+    <span class="wf-cd-tab" style="left:802px">Traduction</span>
+    <span class="wf-cd-tab" style="left:955px">Résumé</span>
+    <span class="wf-cd-collapse"><svg class="wf-i"><use href="#wf-i-chevright"/></svg></span>
+    <div class="wf-pk-list"><div class="wf-pk-card is-active" style="top:0px"><div class="wf-pk-title">Titre du point clé</div><span class="wf-pk-info"><svg class="wf-i"><use href="#wf-i-info"/></svg></span><div class="wf-pk-desc"><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:98%"></i></div><div class="wf-cd-line"><i style="width:30%"></i></div></div><span class="wf-pk-badge">1</span></div><div class="wf-pk-card" style="top:219px"><div class="wf-pk-title">Titre du point clé</div><span class="wf-pk-info"><svg class="wf-i"><use href="#wf-i-info"/></svg></span><div class="wf-pk-desc"><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:98%"></i></div><div class="wf-cd-line"><i style="width:30%"></i></div></div><span class="wf-pk-badge">1</span></div><div class="wf-pk-card" style="top:438px"><div class="wf-pk-title">Titre du point clé</div><span class="wf-pk-info"><svg class="wf-i"><use href="#wf-i-info"/></svg></span><div class="wf-pk-desc"><div class="wf-cd-line"><i style="width:100%"></i></div><div class="wf-cd-line"><i style="width:98%"></i></div><div class="wf-cd-line"><i style="width:30%"></i></div></div><span class="wf-pk-badge">1</span></div></div><span class="wf-pk-track"><span class="wf-pk-thumb"></span></span><span class="wf-pk-tri is-up"></span><span class="wf-pk-tri is-down"></span>
+    <div class="wf-cd-note">Les réponses apportées par nos outils IA sont basées exclusivement sur les contenus de la plateforme, mis à jour par nos auteurs et notre équipe éditoriale. Elles accompagnent votre propre réflexion juridique et doivent être vérifiées par vos soins - Pour plus de détails, voir les CGV et CGU.</div>
+  </div>
+  <div class="wf-sr-help" style="top:730px;left:1709px"><svg class="wf-i"><use href="#wf-i-help"/></svg>Assistance</div>
+  <div class="wf-sr-pagebar"><span></span></div>
+</div>
+          </div>
+        </div>
+        <p class="wf-caption">Points clés d'un document : lecture du document à gauche ; à droite, liste de points clés, chacun avec un titre, une description et un repère numéroté.</p>
+        </div>
         </div>
       </section>
 
@@ -256,6 +386,8 @@
   </footer>
 
   <script src="js/nav.js"></script>
+  <script src="js/wireframes.js"></script>
+  <script src="js/wf-slider.js"></script>
   <script src="js/cas-toc.js"></script>
 </body>
 </html>
