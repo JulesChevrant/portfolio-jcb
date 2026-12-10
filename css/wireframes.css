@@ -1264,3 +1264,128 @@
 .wf-pk-tri { left: 1058px; width: 0; height: 0; border-right: 5px solid transparent; border-left: 5px solid transparent; }
 .wf-pk-tri.is-up { top: 92px; border-bottom: 8px solid #9ca3af; }
 .wf-pk-tri.is-down { top: 643px; border-top: 8px solid #9ca3af; }
+
+/* ==========================================================================
+   Wireframes de la page cas client « Refonte » (plateforme du partenaire)
+   Bloc autonome, préfixe .wf-cr-* : ne modifie aucune règle existante.
+
+   ----- Accueil (écran de référence 1273 px de large, capture défilante) -----
+   Écran de classe « wf-screen wf-cr » ; éléments positionnés en absolu (top/left en
+   ligne). Hauteur totale 2576 px (data-wf-h), cadre 1273 / 842 (--r:1.5119).
+   ========================================================================== */
+.wf-cr { width: 1273px; height: 2576px; background-color: #fff; color: #2b2f36; font-size: 16px; line-height: 24px; }
+.wf-cr * { box-sizing: border-box; }
+.wf-cr svg.wf-i { width: 24px; height: 24px; }
+.wf-cr-a { position: absolute; white-space: nowrap; }
+
+/* ----- En-tête : ligne 1 (compte) et ligne 2 (navigation) ----- */
+.wf-cr-h1 { position: absolute; top: 72px; right: 0; left: 0; height: 1px; background-color: #e3e5e8; }
+.wf-cr-h2 { position: absolute; top: 125px; right: 0; left: 0; height: 1px; background-color: #e3e5e8; }
+.wf-cr .wf-logo { position: absolute; top: 14px; left: 46px; margin-left: 0; }
+.wf-cr .wf-logo-mark { width: 44px; height: 44px; gap: 4px; padding-bottom: 8px; border-radius: 7px; }
+.wf-cr .wf-logo-mark i { width: 6px; }
+.wf-cr .wf-logo-mark i:nth-child(1) { height: 14px; }
+.wf-cr .wf-logo-mark i:nth-child(2) { height: 24px; }
+.wf-cr .wf-logo-mark i:nth-child(3) { height: 18px; }
+.wf-cr .wf-logo-text { margin-left: 10px; font-size: 28px; line-height: 34px; }
+
+.wf-cr-hi { display: flex; align-items: center; gap: 10px; height: 24px; top: 24px; color: #111827; font-size: 15px; font-weight: 500; }
+.wf-cr-hi svg.wf-i { width: 26px; height: 26px; }
+.wf-cr-sep { position: absolute; top: 24px; left: 822px; width: 1px; height: 24px; background-color: #e3e5e8; }
+.wf-cr-badge { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: -8px; margin-top: -2px; border-radius: 50%; background-color: #4b5563; color: #fff; font-size: 12px; font-weight: 700; line-height: 18px; }
+.wf-cr-hi .wf-cr-small { width: 16px; height: 16px; margin-left: -4px; }
+
+.wf-cr-nav { top: 86px; color: #111827; font-size: 17px; font-weight: 500; line-height: 24px; }
+.wf-cr-navc { position: absolute; top: 93px; color: #374151; }
+.wf-cr-navc svg.wf-i { width: 14px; height: 14px; }
+.wf-cr-ai { position: absolute; top: 80px; left: 1089px; display: flex; align-items: center; gap: 9px; height: 34px; padding: 0 14px; border: 1px solid #4b5563; border-radius: 3px; color: #374151; font-size: 16px; font-weight: 500; }
+.wf-cr-ai svg.wf-i { width: 20px; height: 20px; }
+
+/* ----- Bascule de mode, titre et choix du domaine ----- */
+.wf-cr-mode { position: absolute; top: 180px; left: 433px; width: 410px; height: 36px; border-radius: 18px; background-color: #eceef0; font-size: 15px; font-weight: 500; line-height: 36px; text-align: center; }
+.wf-cr-mode span { position: absolute; top: 0; height: 36px; border-radius: 18px; }
+.wf-cr-mode .is-on { left: 207px; width: 203px; background-color: #4b5563; color: #fff; }
+.wf-cr-mode .is-off { left: 0; width: 207px; color: #2b2f36; }
+
+.wf-cr-title { position: absolute; left: 0; width: 1273px; color: #111827; font-size: 42px; font-weight: 500; line-height: 64px; letter-spacing: -0.01em; text-align: center; }
+.wf-cr-sub { position: absolute; left: 0; width: 1273px; color: #2b2f36; font-size: 16px; line-height: 24px; text-align: center; }
+.wf-cr-step { position: absolute; top: 326px; font-size: 16px; line-height: 24px; color: #2b2f36; white-space: nowrap; }
+
+.wf-cr-arrow { position: absolute; top: 389px; width: 18px; height: 18px; color: #6b7280; }
+.wf-cr-arrow svg.wf-i { width: 18px; height: 18px; }
+.wf-cr-chip { position: absolute; top: 380px; height: 36px; overflow: hidden; border-radius: 4px; background-color: #eceef1; color: #2b2f36; font-size: 16px; line-height: 36px; text-align: center; white-space: nowrap; }
+.wf-cr-chip.is-on { background-color: #4b5563; color: #fff; }
+.wf-cr-chip.is-cut { padding-left: 14px; text-align: left; }
+
+.wf-cr-prompt { position: absolute; top: 447px; left: 216px; width: 840px; height: 48px; border: 1px solid #dfe2e6; border-radius: 2px; background-color: #fff; }
+.wf-cr-prompt span { position: absolute; top: 0; left: 16px; color: #6b7280; font-size: 16px; line-height: 46px; white-space: nowrap; }
+.wf-cr-send { position: absolute; top: 4px; right: 3px; display: flex; align-items: center; justify-content: center; width: 41px; height: 40px; border-radius: 3px; background-color: #4b5563; color: #fff; }
+.wf-cr-send svg.wf-i { width: 26px; height: 26px; }
+
+/* ----- Trois repères sous la zone de saisie ----- */
+.wf-cr-info { position: absolute; top: 603px; width: 344px; height: 174px; padding: 24px; overflow: hidden; border: 1px solid #e3e5e8; border-top: 3px solid #9ca3af; border-radius: 6px; background-color: #f6f7f8; }
+.wf-cr-info-h { display: flex; align-items: center; gap: 12px; }
+.wf-cr-info-i { display: flex; align-items: center; justify-content: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background-color: #e5e7eb; color: #4b5563; }
+.wf-cr-info-i svg.wf-i { width: 20px; height: 20px; }
+.wf-cr-info-t { color: #111827; font-size: 16px; font-weight: 500; line-height: 22px; }
+.wf-cr-info-p { margin-top: 14px; color: #4b5563; font-size: 15px; line-height: 22px; }
+
+/* ----- Actualités ----- */
+.wf-cr-news { position: absolute; top: 934px; right: 0; left: 0; height: 350px; background-color: #f1f2f4; }
+.wf-cr-h2t { position: absolute; color: #111827; font-size: 24px; font-weight: 500; line-height: 34px; white-space: nowrap; }
+.wf-cr-more { position: absolute; top: 975px; left: 1014px; display: flex; align-items: center; gap: 12px; color: #111827; font-size: 16px; font-weight: 500; line-height: 24px; white-space: nowrap; }
+.wf-cr-more svg.wf-i { width: 16px; height: 16px; }
+.wf-cr-nw { position: absolute; top: 1039px; width: 272px; }
+.wf-cr-nw-t { color: #111827; font-size: 17px; line-height: 26.5px; white-space: nowrap; }
+.wf-cr-nw-d { margin-top: 9.5px; color: #374151; font-size: 14px; line-height: 20px; }
+.wf-cr-tag { display: inline-block; margin-top: 12px; padding: 0 12px; border: 1px solid #b8bec6; border-radius: 12px; color: #2b2f36; font-size: 14px; font-weight: 500; line-height: 22px; }
+
+/* ----- Contenus exclusifs ----- */
+.wf-cr-tab { position: absolute; top: 1497px; height: 40px; border: 1px solid #c9ced6; border-radius: 3px; background-color: #fff; color: #111827; font-size: 16px; font-weight: 500; line-height: 38px; text-align: center; white-space: nowrap; }
+.wf-cr-tab.is-on { border-color: #4b5563; background-color: #4b5563; color: #fff; }
+.wf-cr-card { position: absolute; top: 1570px; width: 194px; height: 269px; border: 1px solid #e3e5e8; background-color: #fff; text-align: center; }
+.wf-cr-card-t { position: absolute; top: 72px; right: 0; left: 0; color: #111827; font-size: 16px; font-weight: 500; line-height: 24px; }
+.wf-cr-card-l { position: absolute; top: 106px; right: 0; left: 0; }
+.wf-cr-card-l i { display: block; height: 8px; margin: 6px auto; border-radius: 3px; background-color: #e3e6ea; }
+.wf-cr-round { position: absolute; top: 1871px; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 2px solid #9ca3af; border-radius: 50%; color: #4b5563; }
+.wf-cr-round svg.wf-i { width: 16px; height: 16px; }
+
+/* ----- Contenus les plus consultés ----- */
+.wf-cr-top { position: absolute; top: 2086px; width: 290px; text-align: center; }
+.wf-cr-top-n { color: #4b5563; font-size: 26px; font-weight: 700; line-height: 28px; }
+.wf-cr-top-t { margin-top: 14px; color: #111827; font-size: 22px; font-weight: 500; line-height: 28px; white-space: nowrap; }
+.wf-cr-top-k { color: #4b5563; font-size: 14px; letter-spacing: 0.02em; line-height: 20px; }
+
+/* ----- Pied de page ----- */
+.wf-cr-foot { position: absolute; top: 2283px; right: 0; left: 0; height: 293px; background-color: #3b424c; color: #fff; }
+.wf-cr-foot-bar { position: absolute; top: 2501px; right: 0; left: 0; height: 75px; border-top: 1px solid rgba(255, 255, 255, 0.18); background-color: #343a43; }
+.wf-cr .wf-cr-flogo { position: absolute; left: 45px; top: 2352px; margin-left: 0; }
+.wf-cr .wf-cr-flogo .wf-logo-mark { width: 48px; height: 48px; padding-bottom: 9px; }
+.wf-cr .wf-cr-flogo .wf-logo-text { margin-left: 12px; color: #fff; font-size: 32px; line-height: 38px; }
+.wf-cr .wf-cr-flogo.is-2 { left: 347px; top: 2358px; }
+.wf-cr .wf-cr-flogo.is-2 .wf-logo-mark { width: 36px; height: 36px; padding-bottom: 7px; }
+.wf-cr .wf-cr-flogo.is-2 .wf-logo-text { margin-left: 9px; font-size: 21px; }
+.wf-cr-fsep { position: absolute; top: 2341px; width: 1px; height: 96px; background-color: rgba(255, 255, 255, 0.3); }
+.wf-cr-ft { position: absolute; color: #fff; font-size: 15px; line-height: 20px; white-space: nowrap; }
+.wf-cr-fl { position: absolute; height: 18px; border-radius: 3px; background-color: #6b7280; }
+.wf-cr-top-btn { position: absolute; top: 2482px; left: 1209px; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background-color: #fff; color: #3b424c; }
+.wf-cr-top-btn svg.wf-i { width: 14px; height: 14px; stroke-width: 2.4; }
+.wf-cr-help { position: absolute; top: 2516px; left: 1105px; display: flex; align-items: center; justify-content: center; gap: 10px; width: 148px; height: 45px; border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 23px; background-color: #4b5563; color: #fff; font-size: 17px; font-weight: 700; }
+.wf-cr-help svg.wf-i { width: 22px; height: 22px; }
+
+/* ----- Solutions IA (écran de référence 1273 px de large, capture défilante) -----
+   Même en-tête que l'accueil ; hauteur de l'écran fixée en ligne (data-wf-h). ----- */
+.wf-cr-crumb { color: #2b2f36; font-size: 14px; line-height: 20px; }
+.wf-cr-lead { position: absolute; left: 0; width: 1273px; color: #2b2f36; font-size: 19px; line-height: 28px; text-align: center; white-space: nowrap; }
+.wf-cr-h3 { position: absolute; color: #111827; font-size: 19px; font-weight: 500; line-height: 28px; white-space: nowrap; }
+
+.wf-cr-sol { position: absolute; top: 388px; width: 280px; height: 290px; padding: 28px; overflow: hidden; border: 1px solid #e3e5e8; border-top: 3px solid #9ca3af; border-radius: 6px; background-color: #f6f7f8; }
+.wf-cr-sol-h { min-height: 52px; }
+.wf-cr-sol-p { margin-top: 16px; color: #4b5563; font-size: 15px; line-height: 22px; }
+.wf-cr-sol-go { position: absolute; right: 24px; bottom: 22px; color: #374151; }
+.wf-cr-sol-go svg.wf-i { width: 22px; height: 22px; }
+.wf-cr-beta { margin-left: 4px; color: #6b7280; font-size: 12px; font-style: italic; font-weight: 400; }
+
+.wf-cr-feat { position: absolute; width: 546px; padding-left: 24px; border-left: 3px solid #b8bec6; }
+.wf-cr-feat-t { color: #111827; font-size: 17px; font-weight: 500; line-height: 24px; }
+.wf-cr-feat-p { margin-top: 4px; color: #4b5563; font-size: 15px; line-height: 22px; }
